@@ -1,0 +1,5 @@
+# 依赖说明：当前绘画面板脚本使用 Python 自带的 tkinter，无需额外安装第三方库。
+# 如需在 Conda 环境中运行，可直接使用默认 Python。
+
+# 如你的环境没有 tkinter，可安装：
+# conda install -c conda-forge tk
